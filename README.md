@@ -190,6 +190,8 @@ User action -> ViewModel.onEvent(...) -> Repository/UseCases -> Flows/PagingData
 
 # Images from the App
 
-<img width="1080" height="2400" alt="Screenshot_20260713_210702" src="https://github.com/user-attachments/assets/ff65994d-dad0-4925-98a6-02746a0c8811" />
-<img width="1080" height="2400" alt="Screenshot_20260713_185917" src="https://github.com/user-attachments/assets/e34a3303-c8bd-4de8-9ba8-4636d31209e9" />
-<img width="1080" height="2400" alt="Screenshot_20260713_185657" src="https://github.com/user-attachments/assets/d32f7af0-38a7-40b6-93f2-7f46b893ae35" />
+
+<img width="1080" height="2400" alt="Screenshot_20260713_210702" src="https://github.com/user-attachments/assets/fffb1137-f53e-4ec8-a314-92bc1744aa68" />
+<img width="1080" height="2400" alt="Screenshot_20260713_185917" src="https://github.com/user-attachments/assets/8ef2cbda-61ba-4ca2-8fdf-a50b99d5af92" />
+<img width="1080" height="2400" alt="Screenshot_20260713_185657" src="https://github.com/user-attachments/assets/d5300c93-af64-43a6-b6af-e2df40ac6c11" />
+
